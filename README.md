@@ -1,2 +1,2 @@
 # For-practice
-it is to learn git and github
+It is to learn git and github.
