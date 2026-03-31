@@ -1,2 +1,8 @@
 # For-practice
-It is to learn git and github.
+It is to learn git &amp; github.
+
+## Teacher
+Shradha khapra 
+
+## student
+Nuralam
